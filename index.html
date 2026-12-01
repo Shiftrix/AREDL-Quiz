@@ -6,7 +6,7 @@
 <title>AREDL Quiz</title>
 <style>
   :root{
-    --bg:#0a0c10; /* slightly darker background for the page */
+    --bg:#0a0c10;
     --panel:#151922;
     --panel2:#1c212e;
     --border:#2a3040;
@@ -27,14 +27,14 @@
     flex-direction:column;
     align-items:center;
     padding: 30px 20px;
-    overflow-y: auto; /* Allow scrolling for the website part */
+    overflow-y: auto; 
   }
 
   /* ---------- GAME CONTAINER ---------- */
   .game-wrapper {
     width: 100%;
     max-width: 1000px;
-    height: 75vh; /* Takes up 75% of screen height */
+    height: 75vh;
     min-height: 600px;
     background: var(--bg);
     border: 1px solid var(--border);
@@ -42,11 +42,10 @@
     box-shadow: 0 20px 50px rgba(0,0,0,0.5);
     display: flex;
     flex-direction: column;
-    overflow: hidden; /* Keeps the game inside the rounded corners */
+    overflow: hidden;
     position: relative;
   }
 
-  /* Fullscreen mode adjustments */
   .game-wrapper:fullscreen {
     border-radius: 0;
     border: none;
