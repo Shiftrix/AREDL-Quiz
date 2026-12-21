@@ -1,0 +1,143 @@
+body {
+    background-color: #0a0a0a;
+    color: #fff;
+    font-family: "Courier New", monospace;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px 20px;
+    box-sizing: border-box;
+}
+
+.quiz {
+    width: 100%;
+    max-width: 760px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+h1 {
+    text-align: center;
+    margin: 0;
+    font-size: 1.4rem;
+    letter-spacing: 1px;
+}
+
+.stats {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    font-size: 0.9rem;
+    color: #aaa;
+}
+
+.stats b {
+    color: #fff;
+}
+
+#timer {
+    color: #35d07f;
+    font-variant-numeric: tabular-nums;
+}
+
+#guess {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px 16px;
+    font-family: inherit;
+    font-size: 1rem;
+    background: #161616;
+    border: 2px solid #2a2a2a;
+    border-radius: 8px;
+    color: #fff;
+    outline: none;
+    transition: border-color 0.15s;
+}
+
+#guess::placeholder {
+    color: #555;
+}
+
+#guess:focus {
+    border-color: #555;
+}
+
+#guess.correct {
+    border-color: #35d07f;
+}
+
+#guess.wrong {
+    border-color: #ff4d5e;
+    animation: shake 0.3s;
+}
+
+@keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-5px); }
+    75% { transform: translateX(5px); }
+}
+
+.bar-wrap {
+    height: 6px;
+    background: #161616;
+    border: 1px solid #2a2a2a;
+    border-radius: 99px;
+    overflow: hidden;
+}
+
+.bar {
+    height: 100%;
+    width: 0%;
+    background: #35d07f;
+    transition: width 0.3s ease;
+}
+
+#list {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #2a2a2a;
+    border-radius: 8px;
+    overflow: hidden;
+    max-height: 60vh;
+    overflow-y: auto;
+    background: #111;
+}
+
+.row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 6px 12px;
+    border-bottom: 1px solid #1c1c1c;
+    font-size: 0.9rem;
+}
+
+.row:last-child {
+    border-bottom: none;
+}
+
+.row .rank {
+    flex: 0 0 50px;
+    text-align: right;
+    color: #555;
+    font-size: 0.8rem;
+    font-variant-numeric: tabular-nums;
+}
+
+.row .name {
+    flex: 1;
+    color: #333;
+    transition: color 0.2s;
+}
+
+.row.found .name {
+    color: #35d07f;
+    font-weight: bold;
+}
+
+.row.found .rank {
+    color: #35d07f;
+}
